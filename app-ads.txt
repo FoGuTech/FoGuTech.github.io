@@ -1,4 +1,5 @@
 google.com, pub-5718330623234558, DIRECT, f08c47fec0942fa0
+google.com, pub-8476289868277140, DIRECT, f08c47fec0942fa0
 
 # Cila: Memory Repair Shop (LevelPlay / ironSource). Source: Unity docs, ironsource-exchange/app-ads-txt (last updated 2026-10-21).
 OWNERDOMAIN=fogutech.github.io
